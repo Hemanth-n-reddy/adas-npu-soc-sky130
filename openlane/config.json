@@ -1,0 +1,18 @@
+{
+    "DESIGN_NAME": "adas_soc_top",
+    "VERILOG_FILES": [
+        "dir::../rtl/npu/adas_pe_mac.v",
+        "dir::../rtl/npu/adas_systolic_array.v",
+        "dir::../rtl/npu/adas_ppu.v",
+        "dir::../rtl/npu/adas_npu_axi_lite.v",
+        "dir::../rtl/mem/adas_ecc_secded.v",
+        "dir::../rtl/mem/adas_pingpong_sram.v",
+        "dir::../rtl/safety/adas_safety_monitor.v",
+        "dir::../rtl/soc/adas_soc_top.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY": 0.45,
+    "SYNTH_STRATEGY": "AREA 0"
+}

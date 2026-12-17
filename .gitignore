@@ -1,0 +1,6 @@
+sim/*_sim
+sim/*.vcd
+synth/adas_soc_netlist.v
+synth/synth_report.txt
+openlane/runs/
+*.log

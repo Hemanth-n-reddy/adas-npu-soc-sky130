@@ -1,0 +1,16 @@
+read_verilog rtl/npu/adas_pe_mac.v
+read_verilog rtl/npu/adas_systolic_array.v
+read_verilog rtl/npu/adas_ppu.v
+read_verilog rtl/npu/adas_npu_axi_lite.v
+read_verilog rtl/mem/adas_ecc_secded.v
+read_verilog rtl/mem/adas_pingpong_sram.v
+read_verilog rtl/safety/adas_safety_monitor.v
+read_verilog rtl/soc/adas_soc_top.v
+
+hierarchy -check -top adas_soc_top
+proc; opt; fsm; opt; memory; opt
+techmap; opt
+abc -g AND,OR,XOR,NAND,NOR,XNOR,MUX
+clean
+stat
+write_verilog synth/adas_soc_netlist.v

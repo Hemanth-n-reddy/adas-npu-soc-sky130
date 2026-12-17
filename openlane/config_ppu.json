@@ -1,0 +1,9 @@
+{
+    "DESIGN_NAME": "adas_ppu",
+    "VERILOG_FILES": [
+        "dir::../rtl/npu/adas_ppu.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "FP_CORE_UTIL": 40
+}
